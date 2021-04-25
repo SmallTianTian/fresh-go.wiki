@@ -4,9 +4,9 @@
 
 ```shell
 fresh-go new helloword \ # 创建项目最简单的方式
-								--grpc \ # （可选）该项目需要 gRPC
-								--http \ # （可选）该项目需要 HTTP
-								--proxy  # （可选）该项目需要 gRPC 代理
+                --grpc \ # （可选）该项目需要 gRPC
+                --http \ # （可选）该项目需要 HTTP
+                --proxy  # （可选）该项目需要 gRPC 代理
 ```
 
 
@@ -25,7 +25,7 @@ fresh-go new helloword \ # 创建项目最简单的方式
 |
 ├── cmd         // 这里存放着本项目的应用，每个应用一个文件夹
 |    └── helloword    // 这是一个叫 helloword 的应用
-|						└── main.go    // 应用启动文件
+|            └── main.go    // 应用启动文件
 |
 ├── configs     // 这里存放着配置文件模板或默认配置
 |      └── dev_config.yaml
