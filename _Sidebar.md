@@ -1,7 +1,7 @@
 1. 简介
 
-   - [前言](introduction.md)
-   - [工程目录结构](project_structure.md)
+   - [前言](introduction)
+   - [工程目录结构](project_structure)
 
 2. 快速上手
 
